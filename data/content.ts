@@ -26,25 +26,30 @@ export const experiences: ExperienceItem[] = [
   {
     date: "Mar 2025 — Present",
     role: "Software Developer Intern",
-    company: "73Strings, Bengaluru",
+    company: "73 Strings (Goldman Sachs-backed FinTech), Bengaluru",
     summary:
-      "Worked on backend performance optimization and feature development for enterprise financial products using Spring Boot.",
+      "Delivered 346+ commits across 178 merged PRs to a large-scale Spring Boot microservices backend serving enterprise financial products.",
     bullets: [
-      "Developed and enhanced features for the Pluto Excel Add-In, improving usability and functionality.",
-      "Implemented backend caching mechanisms, significantly reducing API response times.",
-      "Optimized multiple high-latency APIs using Datadog insights and performance monitoring.",
-      "Provided on-call support and fixed critical production bugs to ensure system reliability.",
+      "Designed and deployed 15+ RESTful APIs end-to-end (DTOs, DAOs, service, controller layers) integrating Elasticsearch, MySQL/PostgreSQL, and Redis — handling complex filtered, versioned data retrieval at scale.",
+      "Architected multi-tenant, multi-business-unit data isolation across the API layer, enabling secure onboarding of enterprise clients without data leakage.",
+      "Engineered a financial computation engine for NPV, IRR, and discount rate calculations with configurable models, batch aggregation, and data transformation pipelines.",
+      "Built internal APIs for cross-service data synchronization with token-based auth and developed a reusable API logging utility capturing response times across all outgoing microservice calls.",
+      "Eliminated N+1 query patterns; migrated external calls from reactive (WebFlux) to synchronous (RestTemplate) where appropriate, reducing unnecessary overhead.",
+      "Profiled and optimized high-latency APIs using Datadog APM; refactored thread-pool concurrency and tuned Elasticsearch queries — achieving measurable latency reduction across critical endpoints.",
+      "Resolved 20+ production bugs spanning data mappings, date-handling edge cases, null-pointer exceptions, and currency-conversion mismatches — reducing client-reported incidents by 40%.",
+      "Authored 150+ unit tests using JUnit 5, Mockito, and JaCoCo, driving code coverage from ~55% to 95%+ line coverage and 85%+ branch coverage.",
+      "Participated in 76+ code review cycles, refactored monolithic methods into modular helpers, maintained Swagger/OpenAPI documentation, and standardized logging severity levels.",
     ],
     accent: "violet",
   },
   {
-    date: "Mar 2024 — Apr 2024",
-    role: "Event Management & Coordination",
-    company: "BAJA SAE",
+    date: "Nov 2024 — Dec 2024",
+    role: "Java Developer Intern",
+    company: "Octanet Solutions",
     bullets: [
-      "Acted as primary liaison between judges and BAJA SAE teams during evaluations.",
-      "Managed judge scheduling, coordination, and evaluation flow throughout the event.",
-      "Supported large-scale technical competition operations end-to-end.",
+      "Developed RESTful APIs using Spring Boot and Spring MVC, improving data flow efficiency by 30% through optimized request handling and service architecture.",
+      "Integrated Spring Boot backend with React frontend, boosting UI responsiveness by implementing efficient state management.",
+      "Resolved 10+ technical issues across the application stack, reducing average resolution time by 25% through systematic debugging and root-cause analysis.",
     ],
     accent: "teal",
   },
@@ -53,26 +58,27 @@ export const experiences: ExperienceItem[] = [
 export const projects: ProjectItem[] = [
   {
     num: "01",
-    icon: "📱",
-    title: "WhatsApp AddON",
+    icon: "🔗",
+    title: "Snip.ly — URL Shortener (Microservices)",
     description:
-      "A privacy-focused React Native app extending WhatsApp with auto video trimming for statuses, archived status history, community creation with broadcast messaging, and full local-storage privacy for call history and chats.",
-    tech: ["React Native", "Expo", "Node.js", "TypeScript"],
+      "Distributed URL shortener with microservices communicating via gRPC (Protocol Buffers). Features Redis cache-aside for sub-millisecond redirects, sliding-window rate limiter, Apache Kafka event-driven analytics pipeline, JWT auth, Base62 short-code generation with collision detection, and a React dashboard with Recharts-powered analytics.",
+    tech: ["Node.js", "React", "Kafka", "Cassandra", "Redis", "gRPC"],
     iconTint: "teal",
+    featured: true,
     links: {
-      repo: "https://github.com/JaiGoel12/App-Dev-Whatsapp-Addon",
+      repo: "https://github.com/JaiGoel12/Snip.ly",
     },
   },
   {
     num: "02",
-    icon: "🔐",
-    title: "Enhanced MFA Using AI",
+    icon: "📚",
+    title: "Maths Academy — Ed-Tech Mobile App",
     description:
-      "Multi-factor biometric authentication system combining face recognition, voice biometrics via GMM, and secret phrase verification. Includes automatic file encryption and real-time ML-based authentication processing on failed attempts.",
-    tech: ["Python", "OpenCV", "Scikit-learn", "Librosa", "Cryptography"],
+      "Full-stack cross-platform mobile learning app for CBSE math students (Classes 9–12) with an integrated admin CMS, serving 100+ users. Features Google OAuth (PKCE), timed assessment engine, weekly leaderboard, push notification pipeline via Expo Push Tokens & Supabase Edge Functions, and Row Level Security policies.",
+    tech: ["React Native", "Expo", "TypeScript", "Supabase"],
     iconTint: "orange",
     links: {
-      repo: "https://github.com/JaiGoel12/Enhanced-MFA-using-AI",
+      repo: "https://github.com/JaiGoel12/Maths-Academy",
     },
   },
   {
@@ -80,13 +86,24 @@ export const projects: ProjectItem[] = [
     icon: "🖥️",
     title: "Real-Time Collaborative Code Editor",
     description:
-      "Solves remote pair programming challenges by enabling synchronous multi-developer coding. WebSocket-based with Socket.io for instant updates, Clerk authentication, room management, and user presence tracking. Copyright applied.",
+      "Real-time collaborative code editor enabling multiple developers to code synchronously with incremental change broadcasting (insert/delete/replace ops). WebSocket-based synchronization with room-scoped events, cursor tracking, typing indicators, Clerk auth with user presence, and multi-language editing via CodeMirror. Registered Copyright.",
     tech: ["React", "Node.js", "Socket.io", "CodeMirror", "Clerk"],
     iconTint: "violet",
-    featured: true,
     links: {
       repo: "https://github.com/JaiGoel12/Realtime-code-editor",
       live: "https://realtime-code-editor-ashen.vercel.app/",
+    },
+  },
+  {
+    num: "04",
+    icon: "🔐",
+    title: "Enhanced MFA Using AI",
+    description:
+      "Multi-factor biometric authentication combining real-time face recognition (OpenCV), voice biometrics via GMM with MFCC-based audio feature extraction, and secret phrase verification via Google Speech Recognition API. Includes Fernet symmetric encryption (AES-128-CBC) with secure deletion on auth failure and modular pipeline with graceful degradation.",
+    tech: ["Python", "OpenCV", "Scikit-learn", "Librosa", "Cryptography"],
+    iconTint: "teal",
+    links: {
+      repo: "https://github.com/JaiGoel12/Enhanced-MFA-using-AI",
     },
   },
 ];

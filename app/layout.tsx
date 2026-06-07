@@ -18,7 +18,7 @@ const syne = Syne({
 export const metadata: Metadata = {
   title: "Jai Kumar Goel — Portfolio",
   description:
-    "Full-stack software developer & CS undergrad. Backends, UIs, and AI-powered systems.",
+    "Full-stack software developer & CS undergrad. Spring Boot microservices, React frontends, and distributed systems.",
 };
 
 export default function RootLayout({
