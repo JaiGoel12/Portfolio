@@ -67,6 +67,7 @@ export const projects: ProjectItem[] = [
     featured: true,
     links: {
       repo: "https://github.com/JaiGoel12/Snip.ly",
+      live: "https://url-shortener-phi-eight-99.vercel.app/",
     },
   },
   {
@@ -74,7 +75,7 @@ export const projects: ProjectItem[] = [
     icon: "📚",
     title: "Maths Academy — Ed-Tech Mobile App",
     description:
-      "Full-stack cross-platform mobile learning app for CBSE math students (Classes 9–12) with an integrated admin CMS, serving 100+ users. Features Google OAuth (PKCE), timed assessment engine, weekly leaderboard, push notification pipeline via Expo Push Tokens & Supabase Edge Functions, and Row Level Security policies.",
+      "Full-stack cross-platform mobile learning app for CBSE math students (Classes 9–12) with an integrated admin CMS. Features Google OAuth (PKCE), timed assessment engine, weekly leaderboard, push notification pipeline via Expo Push Tokens & Supabase Edge Functions, and Row Level Security policies.",
     tech: ["React Native", "Expo", "TypeScript", "Supabase"],
     iconTint: "orange",
     links: {
